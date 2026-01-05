@@ -1,0 +1,210 @@
+{
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook"
+  },
+  "prettier.semi": false,
+  "prettier.htmlWhitespaceSensitivity": "ignore",
+  "git.enableSmartCommit": true,
+  "terminal.integrated.inheritEnv": true,
+  "redhat.telemetry.enabled": true,
+  // "[html]": {
+  //     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  // },
+  "vs-kubernetes": {
+    "vscode-kubernetes.minikube-path.mac": "/Users/rukundo/.vs-kubernetes/tools/minikube/darwin-amd64/minikube",
+    "vscode-kubernetes.helm-path.mac": "/Users/rukundo/.vs-kubernetes/tools/helm/darwin-amd64/helm"
+  },
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+  "html.format.templating": true,
+  "php.validate.executablePath": "",
+  "prettier.requireConfig": true,
+  "json.schemas": [],
+  "files.associations": {
+    "**/*.html": "html",
+    "**/templates/*": "django-html",
+    "**/requirements{/**,*}.{txt,in}": "pip-requirements",
+    "*.js": "javascriptreact",
+    "*.html": "django-html",
+    "*.ts": "typescriptreact"
+  },
+  "emmet.includeLanguages": {
+    "django-html": "html"
+  },
+  "beautify.language": {
+
+    "html": ["htm", "html", "django-html"]
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+  "editor.formatOnType": false, // required
+  "editor.formatOnPaste": true, // optional
+  "editor.formatOnSave": true, // optional
+  "editor.formatOnSaveMode": "file", // required to format on save
+  "files.autoSave": "onFocusChange", // optional but recommended
+  "vs-code-prettier-eslint.prettierLast": false, // set as "true" to run 'prettier' last not first
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "python.defaultInterpreterPath": "/usr/local/bin/python3",
+  "python.formatting.provider": "black",
+  "editor.minimap.enabled": false,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "editor.fontWeight": "normal",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.iconTheme": "material-icon-theme",
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[python]": {
+    "editor.formatOnType": true
+  },
+  "minify.js": {
+    "mangle": true,
+    "compress": {
+      "sequences": true,
+      "properties": true,
+      "dead_code": true,
+      "drop_debugger": true,
+      "unsafe": false,
+      "unsafe_comps": false,
+      "conditionals": true,
+      "comparisons": true,
+      "evaluate": true,
+      "booleans": true,
+      "loops": true,
+      "unused": true,
+      "hoist_funs": true,
+      "keep_fargs": true,
+      "keep_fnames": false,
+      "hoist_vars": false,
+      "if_return": true,
+      "join_vars": true,
+      "collapse_vars": false,
+      "reduce_vars": false,
+      "side_effects": true,
+      "pure_getters": false,
+      "pure_funcs": null,
+      "negate_iife": false,
+      "drop_console": false,
+      "passes": 1,
+      "global_defs": {}
+    },
+    "output": {
+      "ascii_only": false,
+      "inline_script": false,
+      "max_line_len": 32000,
+      "braces": false,
+      "semicolons": true,
+      "comments": false,
+      "shebang": true,
+      "preamble": null,
+      "quote_style": "best"
+    }
+  },
+  "git.ignoreRebaseWarning": true,
+  "editor.inlineSuggest.suppressSuggestions": true,
+  "gitlens.ai.experimental.provider": "openai",
+  "gitlens.ai.experimental.openai.model": "gpt-4-1106-preview",
+  "nxConsole.showNodeVersionOnStartup": false,
+  "cmake.configureOnOpen": true,
+  "terminal.integrated.automationProfile.windows": {},
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.profiles.osx": {
+    "bash": {
+      "path": "bash",
+      "args": ["-l"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.profiles.windows": {
+      "Git Bash": {
+        "path": [ "C:\\Program Files\\Git\\bin\\bash.exe" ],
+        "args": [ "--login" ]
+      }
+  },
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "editor.codeActionsOnSave": {
+  
+
+    "source.fixAll.eslint": "explicit"
+  },
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "go.toolsManagement.autoUpdate": true,
+  "workbench.list.openMode": "doubleClick",
+  "rust-analyzer.restartServerOnConfigChange": true,
+  "rust-analyzer.diagnostics.styleLints.enable": true,
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer"
+    
+  },
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "typescriptreact": true
+  },
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+
+  },
+  "intelephense.environment.phpVersion": "7.3.3",
+  "[azure-pipelines]": {
+  
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.copyWithSyntaxHighlighting": false,
+  "github.copilot.editor.enableAutoCompletions": false,
+  "docker.extension.enableComposeLanguageServer": false,
+  "biome.suggestInstallingGlobally": false,
+  "diffEditor.ignoreTrimWhitespace": true,
+  "[swift]": {
+    "editor.defaultFormatter": "swiftlang.swift-vscode"
+  },
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "notebook.codeActionsOnSave": {
+
+  },
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "git.terminalAuthentication": false,
+  "database-client.autoSync": true,
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+}

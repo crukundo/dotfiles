@@ -1,0 +1,10 @@
+# Private/sensitive configs
+.zshrc
+.npmrc
+.env*
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
